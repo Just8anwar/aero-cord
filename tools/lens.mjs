@@ -31,7 +31,6 @@ function lens({ rim, bend, power }) {
 
 const lenses = {
     "--_lens-large": lens({ rim: 24, bend: 70, power: 1.7 }), // panels
-    "--_lens-small": lens({ rim: 12, bend: 26, power: 1.7 }), // menus, bars and pills
 };
 
 if (process.argv.includes("--print")) console.log(JSON.stringify(lenses));

@@ -2,7 +2,7 @@
  * @name Aero Watery
  * @description Mountain lake and turquoise glass. Frutiger Aero with real bending glass.
  * @author Just8anwar
- * @version 1.1.1
+ * @version 1.2.0
  * @source https://github.com/Just8anwar/aero-cord
  */
 
@@ -52,36 +52,32 @@
 /* Discord drops .app-focused from <html> when its window loses focus */
 :root:not(.app-focused) { --_glass: var(--aero-glass-unfocused); }
 
-body { --_pane-fx: none; --_float-fx: none; --_pane-tint: 100%; --_float-tint: 100%; --_rim-tint: 100%; --_core: 0px; --_core-soft: 0px; }
+body { --_pane-fx: none; --_pane-tint: 100%; --_float-tint: 100%; --_rim-tint: 100%; --_core: 0px; --_core-soft: 0px; }
 @container style(--_glass: light) {
     body {
         --_pane-fx: blur(calc(var(--aero-blur) * 5)) saturate(1.25) brightness(var(--_lift, 1));
-        --_float-fx: blur(calc(var(--aero-blur) * 6)) saturate(1.25);
         --_pane-tint: var(--aero-glass-strength);
-        --_float-tint: 82%;
+        --_float-tint: 90%;
         --_rim-tint: 0%;
     }
 }
 @container style(--_glass: full) {
     body {
-        /* The lens is an SVG displacement filter. tools/lens.mjs makes these two lines. */
+        /* The lens is an SVG displacement filter. tools/lens.mjs makes this line. */
         --_lens-large: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeImage href='data:image/svg%2Bxml%2C%253Csvg xmlns=%2527http://www.w3.org/2000/svg%2527 width=%2527100%2525%2527 height=%2527100%2525%2527%253E%253Cdefs%253E%253ClinearGradient id=%2527l%2527 %253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(255%252C0%252C0)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(230%252C0%252C0)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(206%252C0%252C0)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(181%252C0%252C0)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(161%252C0%252C0)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(144%252C0%252C0)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(133%252C0%252C0)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(128%252C0%252C0)%2527/%253E%253C/linearGradient%253E%253ClinearGradient id=%2527r%2527 x1=%25271%2527 x2=%25270%2527%253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(0%252C255%252C255)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(25%252C255%252C255)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(50%252C255%252C255)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(74%252C255%252C255)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(95%252C255%252C255)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(111%252C255%252C255)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(123%252C255%252C255)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(128%252C255%252C255)%2527/%253E%253C/linearGradient%253E%253ClinearGradient id=%2527t%2527 x2=%25270%2527 y2=%25271%2527%253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(0%252C255%252C0)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(0%252C230%252C0)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(0%252C206%252C0)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(0%252C181%252C0)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(0%252C161%252C0)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(0%252C144%252C0)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(0%252C133%252C0)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(0%252C128%252C0)%2527/%253E%253C/linearGradient%253E%253ClinearGradient id=%2527b%2527 x2=%25270%2527 y1=%25271%2527%253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(255%252C0%252C255)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(255%252C25%252C255)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(255%252C50%252C255)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(255%252C74%252C255)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(255%252C95%252C255)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(255%252C111%252C255)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(255%252C123%252C255)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(255%252C128%252C255)%2527/%253E%253C/linearGradient%253E%253C/defs%253E%253Crect width=%2527100%2525%2527 height=%2527100%2525%2527 fill=%2527rgb(128%252C128%252C128)%2527/%253E%253Crect width=%252724%2527 height=%2527100%2525%2527 fill=%2527url(%2523l)%2527 style=%2527mix-blend-mode:lighten%2527/%253E%253Crect width=%2527100%2525%2527 height=%252724%2527 fill=%2527url(%2523t)%2527 style=%2527mix-blend-mode:lighten%2527/%253E%253Cg style=%2527mix-blend-mode:darken%2527 transform=%2527translate(-24)%2527%253E%253Crect x=%2527100%2525%2527 width=%252724%2527 height=%2527100%2525%2527 fill=%2527url(%2523r)%2527/%253E%253C/g%253E%253Cg style=%2527mix-blend-mode:darken%2527 transform=%2527translate(0%252C-24)%2527%253E%253Crect y=%2527100%2525%2527 width=%2527100%2525%2527 height=%252724%2527 fill=%2527url(%2523b)%2527/%253E%253C/g%253E%253C/svg%253E' preserveAspectRatio='none' result='m'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='m' scale='140' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/svg%3E#g");
-        --_lens-small: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeImage href='data:image/svg%2Bxml%2C%253Csvg xmlns=%2527http://www.w3.org/2000/svg%2527 width=%2527100%2525%2527 height=%2527100%2525%2527%253E%253Cdefs%253E%253ClinearGradient id=%2527l%2527 %253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(255%252C0%252C0)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(230%252C0%252C0)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(206%252C0%252C0)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(181%252C0%252C0)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(161%252C0%252C0)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(144%252C0%252C0)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(133%252C0%252C0)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(128%252C0%252C0)%2527/%253E%253C/linearGradient%253E%253ClinearGradient id=%2527r%2527 x1=%25271%2527 x2=%25270%2527%253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(0%252C255%252C255)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(25%252C255%252C255)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(50%252C255%252C255)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(74%252C255%252C255)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(95%252C255%252C255)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(111%252C255%252C255)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(123%252C255%252C255)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(128%252C255%252C255)%2527/%253E%253C/linearGradient%253E%253ClinearGradient id=%2527t%2527 x2=%25270%2527 y2=%25271%2527%253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(0%252C255%252C0)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(0%252C230%252C0)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(0%252C206%252C0)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(0%252C181%252C0)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(0%252C161%252C0)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(0%252C144%252C0)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(0%252C133%252C0)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(0%252C128%252C0)%2527/%253E%253C/linearGradient%253E%253ClinearGradient id=%2527b%2527 x2=%25270%2527 y1=%25271%2527%253E%253Cstop offset=%25270%2527 stop-color=%2527rgb(255%252C0%252C255)%2527/%253E%253Cstop offset=%25270.12%2527 stop-color=%2527rgb(255%252C25%252C255)%2527/%253E%253Cstop offset=%25270.25%2527 stop-color=%2527rgb(255%252C50%252C255)%2527/%253E%253Cstop offset=%25270.4%2527 stop-color=%2527rgb(255%252C74%252C255)%2527/%253E%253Cstop offset=%25270.55%2527 stop-color=%2527rgb(255%252C95%252C255)%2527/%253E%253Cstop offset=%25270.7%2527 stop-color=%2527rgb(255%252C111%252C255)%2527/%253E%253Cstop offset=%25270.85%2527 stop-color=%2527rgb(255%252C123%252C255)%2527/%253E%253Cstop offset=%25271%2527 stop-color=%2527rgb(255%252C128%252C255)%2527/%253E%253C/linearGradient%253E%253C/defs%253E%253Crect width=%2527100%2525%2527 height=%2527100%2525%2527 fill=%2527rgb(128%252C128%252C128)%2527/%253E%253Crect width=%252712%2527 height=%2527100%2525%2527 fill=%2527url(%2523l)%2527 style=%2527mix-blend-mode:lighten%2527/%253E%253Crect width=%2527100%2525%2527 height=%252712%2527 fill=%2527url(%2523t)%2527 style=%2527mix-blend-mode:lighten%2527/%253E%253Cg style=%2527mix-blend-mode:darken%2527 transform=%2527translate(-12)%2527%253E%253Crect x=%2527100%2525%2527 width=%252712%2527 height=%2527100%2525%2527 fill=%2527url(%2523r)%2527/%253E%253C/g%253E%253Cg style=%2527mix-blend-mode:darken%2527 transform=%2527translate(0%252C-12)%2527%253E%253Crect y=%2527100%2525%2527 width=%2527100%2525%2527 height=%252712%2527 fill=%2527url(%2523b)%2527/%253E%253C/g%253E%253C/svg%253E' preserveAspectRatio='none' result='m'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='m' scale='52' xChannelSelector='R' yChannelSelector='G'/%3E%3C/filter%3E%3C/svg%3E#g");
         /* Blur comes first, so if the lens ever stops loading the blur still works */
         --_pane-fx: blur(var(--aero-blur)) saturate(1.25) brightness(var(--_lift, 1)) var(--_lens-large);
-        --_bar-fx: blur(var(--aero-blur)) saturate(1.25) brightness(var(--_lift, 1)) var(--_lens-small);
-        --_float-fx: blur(calc(var(--aero-blur) * 3)) saturate(1.25) brightness(var(--_lift, 1)) var(--_lens-small);
         --_pane-tint: var(--aero-glass-strength);
-        --_float-tint: 76%;
+        --_float-tint: 90%;
         --_rim-tint: 14%;
         --_core: 18px;      /* the outer 18px stay clear so the bend shows */
         --_core-soft: 9px;
     }
 }
 
-/* Settings opens on top of every glass panel. Switch their glass off meanwhile, or it is all redrawn
+/* Settings, full profiles and dialogs open on top of every glass panel. Switch their glass off meanwhile, or it is all redrawn
    behind the window on each frame of the opening animation, each scroll step and each hover. */
-body:has(.modal__F9ieB, .standardSidebarView_jnk11m) { --_pane-fx: none; --_bar-fx: none; --_rim-tint: 45%; }
+body:has(.modal__F9ieB, .standardSidebarView_jnk11m, .user-profile-modal-v2, .root__KoJTP, .container_dvN-MP) { --_pane-fx: none; --_rim-tint: 45%; }
 
 /* ====================================================================
    2. Palette
@@ -387,9 +383,7 @@ body, .app_QbT-Jy, .app_YRXZu0, .layers_YRXZu0, .layer_C_WHpX, .appAsidePanelWra
 [class*="subtitleContainer_"], .container_zrUwGA > .container_ybUK7Z, .container_nMe-a6 > .container_ybUK7Z,
 .homeWrapper_8iSxT3 > .container_ybUK7Z, .container_FrbQJp > .container_ybUK7Z, .container_UU236g > .container_ybUK7Z,
 .shop_Mqg79R > div > .container_ybUK7Z, .container_Og3lGk > .container_ybUK7Z, .headerBar_tSk_LE, .headerBar_Y0eJLL {
-    background: linear-gradient(rgb(255 255 255 / calc(var(--_sheen) * .8)), rgb(255 255 255 / calc(var(--_sheen) * .2)) 49%, rgb(255 255 255 / 0) 50%, rgb(255 255 255 / calc(var(--_sheen) * .25))), var(--_pane-bg);
-    -webkit-backdrop-filter: var(--_bar-fx, var(--_pane-fx));
-    backdrop-filter: var(--_bar-fx, var(--_pane-fx));
+    background: linear-gradient(rgb(255 255 255 / calc(var(--_sheen) * .8)), rgb(255 255 255 / calc(var(--_sheen) * .2)) 49%, rgb(255 255 255 / 0) 50%, rgb(255 255 255 / calc(var(--_sheen) * .25))), var(--_float-bg);
     border: 0 !important;
     border-radius: var(--_r) !important;
     box-shadow: var(--_rim), var(--_drop);
@@ -542,13 +536,12 @@ body, .app_QbT-Jy, .app_YRXZu0, .layers_YRXZu0, .layer_C_WHpX, .appAsidePanelWra
 
 /* ====================================================================
    11. Things that float: menus, tooltips, pickers, dialogs, profiles
+   Glossy but without a glass filter: it would be redrawn on every hover.
    ==================================================================== */
 [class*="menu_"][role="menu"], .autocomplete_rg6La1, .contentWrapper_58b0l2, .messagesPopoutWrap_6bgemo,
 .container_cbVzxY, .popout_j5xNzb, .tooltip_ZDdyhE, .tooltip_3_v8qp,
 .outer_P1YEjQ.user-profile-popout:not(.custom-theme-background), .bar_t1P8Sn {
-    background: linear-gradient(rgb(255 255 255 / calc(var(--_sheen) * .9)), transparent 64px), var(--_pool), var(--_float-bg) !important;
-    -webkit-backdrop-filter: var(--_float-fx);
-    backdrop-filter: var(--_float-fx);
+    background: linear-gradient(rgb(255 255 255 / calc(var(--_sheen) * .9)), transparent 64px), var(--_pool), color-mix(in srgb, var(--_pane) 97%, transparent) !important;
     border: 0;
     box-shadow: var(--_rim), 0 0 0 1px rgb(0 30 55 / .28), 0 14px 38px rgb(0 20 40 / .45);
 }
@@ -577,7 +570,7 @@ body, .app_QbT-Jy, .app_YRXZu0, .layers_YRXZu0, .layer_C_WHpX, .appAsidePanelWra
 }
 [class*="contentRegion_"] { overflow: hidden; }
 /* Give their scrollers a layer of their own, or the whole window is repainted on every scroll step */
-:is(.modal__F9ieB, .root__KoJTP, .container_dvN-MP) [class*="scrollerBase_"], [class*="sidebarRegionScroller_"], [class*="contentRegionScroller_"] { will-change: scroll-position; }
+:is(.modal__F9ieB, .root__KoJTP, .container_dvN-MP, .contentWrapper_58b0l2, .messagesPopoutWrap_6bgemo, .user-profile-modal-v2) [class*="scrollerBase_"], [class*="sidebarRegionScroller_"], [class*="contentRegionScroller_"] { will-change: scroll-position; }
 [class*="standardSidebarView_"] { padding: calc(var(--custom-app-top-bar-height, 36px) + 2px) var(--_gap) var(--_gap); box-sizing: border-box; gap: var(--_gap); }
 .item_xyJHva { font-family: var(--_ui); font-weight: 500; }
 [class*="contentColumn_"] h1, [class*="contentColumn_"] h2 { font-family: var(--_ui); }

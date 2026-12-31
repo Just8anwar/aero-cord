@@ -85,7 +85,8 @@ The "off" mode has no filter at all. The highlight that follows the rim when you
 
 - Nothing in the theme animates by itself. On the mock page, an idle window drew 0 frames in 3 seconds.
 - Chat has no glass filter behind it. In Full, scrolling still redraws the panels next to it.
-- The settings window is solid, and the glass behind it switches off while it is open, so it opens and scrolls smoothly.
+- Only the side panels use the glass filter. Menus, popups, the top bar and the settings window are glossy but solid, because a filter there is redrawn on every hover.
+- While settings, a full profile or a dialog is open, the glass behind it switches off.
 - When a game has focus, the theme drops to `light`. Set `--aero-glass-unfocused: off` to save more.
 
 This was measured on a machine without a graphics card, so there is no FPS number from a real game yet.
