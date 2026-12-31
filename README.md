@@ -112,3 +112,7 @@ node tools/build.mjs    # makes the three downloads from aero-cord.theme.css
 If Playwright has no browser of its own, set `CHROME` to your Chrome path.
 
 Photo credits and licences are in [CREDITS.md](CREDITS.md).
+
+## Licence
+
+The theme and tools are under the [MIT licence](LICENSE). It does not cover the photos in `wallpapers/` or the screenshots in `docs/` that show them. Those keep the licences in [CREDITS.md](CREDITS.md).
