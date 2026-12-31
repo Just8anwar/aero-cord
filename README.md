@@ -1,36 +1,51 @@
 # Aero Cord
 
-A Vencord theme with the glossy look of 2006 to 2010: sky, water, grass and glass. The side panels are clear at the rim and bend the photo behind them. It has a day and a night version, and chat stays plain so you can read it.
+Three Vencord themes with the glossy look of 2006 to 2010: sky, water, grass and glass. The side panels are clear at the rim and bend the photo behind them. Chat stays plain so you can read it.
 
-| Before | After |
-| --- | --- |
-| ![Discord in light mode without the theme](docs/before-day.jpg) | ![The day version](docs/chat-day.jpg) |
-| ![Discord in dark mode without the theme](docs/before.jpg) | ![The night version](docs/chat-night.jpg) |
+## Pick one
 
-These pictures come from a mock Discord page in this repo (`test/mock.html`), not from the real app.
+| Light | Dark | Watery |
+| --- | --- | --- |
+| ![Aero Light](docs/light-chat.jpg) | ![Aero Dark](docs/dark-chat.jpg) | ![Aero Watery](docs/watery-chat.jpg) |
+| Blue sky and green grass | Starry night | Mountain lake, turquoise glass |
+| **[Download Light](https://github.com/Just8anwar/aero-cord/releases/latest/download/aero-light.theme.css)** | **[Download Dark](https://github.com/Just8anwar/aero-cord/releases/latest/download/aero-dark.theme.css)** | **[Download Watery](https://github.com/Just8anwar/aero-cord/releases/latest/download/aero-watery.theme.css)** |
 
 ## Install
 
-1. In Discord, open User Settings, then Themes in the Vencord section.
-2. Open the Online Themes tab and paste this link:
+1. Download one of the three files above.
+2. In Discord, open User Settings, then Themes in the Vencord section, and click **Open Themes Folder**.
+3. Put the file in that folder, go back to Discord and switch the theme on.
+
+To change looks, switch one off and another on. Use only one at a time.
+
+It also helps to set Discord's own Appearance to match: Light for Light and Watery, Dark for Dark. The themes work either way, but a few small parts keep Discord's own colors.
+
+**Want automatic updates?** Skip the download and paste one of these links into the Online Themes tab:
 
 ```
-https://raw.githubusercontent.com/Just8anwar/aero-cord/main/aero-cord.theme.css
+https://raw.githubusercontent.com/Just8anwar/aero-cord/main/aero-light.theme.css
+https://raw.githubusercontent.com/Just8anwar/aero-cord/main/aero-dark.theme.css
+https://raw.githubusercontent.com/Just8anwar/aero-cord/main/aero-watery.theme.css
 ```
 
-Discord's light theme gives you day and its dark themes give you night. Switch in User Settings, Appearance.
+## Before and after
 
-To keep your own copy instead, download `aero-cord.theme.css` into your Vencord themes folder.
+| Before | After |
+| --- | --- |
+| ![Discord in light mode without the theme](docs/before-day.jpg) | ![Aero Light](docs/light-chat.jpg) |
+| ![Discord in dark mode without the theme](docs/before.jpg) | ![Aero Dark](docs/dark-chat.jpg) |
 
-## Settings
+These pictures come from a mock Discord page in this repo (`test/mock.html`), not from the real app.
 
-They are at the top of the file. With the online link, put your changes in QuickCSS:
+## Settings (optional)
+
+They are at the top of each file. If you use a link, put your changes in QuickCSS:
 
 ```css
 :root:root {
     --aero-glass: light;
     --aero-round: 10px;
-    --aero-day-wallpaper: url("https://raw.githubusercontent.com/Just8anwar/aero-cord/main/wallpapers/day-lake.jpg");
+    --aero-wallpaper: url("https://raw.githubusercontent.com/Just8anwar/aero-cord/main/wallpapers/day-hills.jpg");
 }
 ```
 
@@ -38,9 +53,9 @@ They are at the top of the file. With the online link, put your changes in Quick
 | --- | --- |
 | `--aero-glass` | `full` bends and blurs, `light` only blurs, `off` uses solid panels |
 | `--aero-glass-unfocused` | Quality while another window has focus. Starts at `light` |
-| `--aero-day-wallpaper`, `--aero-night-wallpaper` | Background photos |
-| `--aero-day-tint`, `--aero-night-tint`, `--aero-night-glow` | Color wash over the photo. `none` keeps the original colors |
-| `--aero-day-accent`, `--aero-night-accent` and the other colors | Buttons, links, glass, chat and text |
+| `--aero-wallpaper` | Background photo |
+| `--aero-tint` | Color wash over the photo. `none` keeps the original colors |
+| `--aero-accent`, `--aero-glass-color`, `--aero-paper`, `--aero-text` | Buttons and links, side panels, chat background, text |
 | `--aero-blur` | Blur strength. Above `5px` the bent edges get hard to see |
 | `--aero-round`, `--aero-gap` | Corner roundness and space between panels |
 | `--aero-glass-strength`, `--aero-chat-strength` | How solid the side panels and the chat background are |
@@ -49,12 +64,12 @@ Vencord only loads pictures from sites on its list, such as GitHub and Imgur. A 
 
 ## More screens
 
-| Day | Night |
-| --- | --- |
-| ![Friends, day](docs/friends-day.jpg) | ![Friends, night](docs/friends-night.jpg) |
-| ![Menus and popouts, day](docs/popouts-day.jpg) | ![Menus and popouts, night](docs/popouts-night.jpg) |
-| ![Settings, day](docs/settings-day.jpg) | ![Settings, night](docs/settings-night.jpg) |
-| ![Voice call, day](docs/call-day.jpg) | ![Voice call, night](docs/call-night.jpg) |
+| Light | Dark | Watery |
+| --- | --- | --- |
+| ![Friends, Light](docs/light-friends.jpg) | ![Friends, Dark](docs/dark-friends.jpg) | ![Friends, Watery](docs/watery-friends.jpg) |
+| ![Menus and popouts, Light](docs/light-popouts.jpg) | ![Menus and popouts, Dark](docs/dark-popouts.jpg) | ![Menus and popouts, Watery](docs/watery-popouts.jpg) |
+| ![Settings, Light](docs/light-settings.jpg) | ![Settings, Dark](docs/dark-settings.jpg) | ![Settings, Watery](docs/watery-settings.jpg) |
+| ![Voice call, Light](docs/light-call.jpg) | ![Voice call, Dark](docs/dark-call.jpg) | ![Voice call, Watery](docs/watery-call.jpg) |
 
 | Glass light | Glass off |
 | --- | --- |
@@ -70,6 +85,7 @@ The "off" mode has no filter at all. The highlight that follows the rim when you
 
 - Nothing in the theme animates by itself. On the mock page, an idle window drew 0 frames in 3 seconds.
 - Chat has no glass filter behind it. In Full, scrolling still redraws the panels next to it.
+- The settings window is solid on purpose, so it scrolls smoothly.
 - When a game has focus, the theme drops to `light`. Set `--aero-glass-unfocused: off` to save more.
 
 This was measured on a machine without a graphics card, so there is no FPS number from a real game yet.
@@ -86,8 +102,11 @@ This was measured on a machine without a graphics card, so there is no FPS numbe
 npm install playwright
 node test/shots.mjs     # remakes docs/
 node test/checks.mjs    # text contrast and drawing cost
-node tools/lens.mjs     # rebuilds the glass lens inside the theme
+node tools/lens.mjs     # rebuilds the glass lens inside aero-cord.theme.css
+node tools/build.mjs    # makes the three downloads from aero-cord.theme.css
 ```
+
+`aero-cord.theme.css` is the source of all three. It follows Discord's light or dark setting. Edit it, not the three downloads.
 
 If Playwright has no browser of its own, set `CHROME` to your Chrome path.
 

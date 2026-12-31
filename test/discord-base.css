@@ -175,3 +175,8 @@ svg{display:block;flex:none}
 .colorable_K9Xq13{width:52px;height:48px;border-radius:12px;display:grid;place-items:center;background:#333;color:#fff}
 .colorable_K9Xq13.red_K9Xq13{background:#d22d39;width:64px}
 .botTagRegular_feVUtO{font-size:10px;padding:1px 6px;background:#5865f2;color:#fff;border-radius:4px;vertical-align:2px}
+.backdrop_x{inset:0;background:#000a}
+.modal__F9ieB{inset:0;display:grid;place-items:center;padding:44px}
+.settings_x{width:1200px;height:100%;display:flex;background:var(--background-base-low);border-radius:12px;overflow:hidden}
+.sidebar_cR4ic2{width:280px;flex:none;padding:16px;overflow:hidden;border-right:1px solid var(--border-subtle)}
+.scroll_x{flex:1;overflow-y:scroll;padding:36px 40px;scrollbar-width:thin}

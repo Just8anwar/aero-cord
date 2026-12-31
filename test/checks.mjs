@@ -16,8 +16,8 @@ const texts = {
     settings: [".item_xyJHva", ".side_6zZYhF h4", ".row_x small", ".lookFilled_9OQtot.colorBrand_9OQtot", ".lookFilled_9OQtot.colorGreen_9OQtot", ".lookFilled_9OQtot.colorRed_9OQtot", ".lookFilled_9OQtot.colorPrimary_9OQtot"],
     popouts: [".menu_M3qk4j [role=menuitem]", ".colorDanger_M3qk4j", ".tooltip_ZDdyhE", ".profileBody_x p"],
 };
-for (const mode of ["light", "dark"]) for (const [screen, list] of Object.entries(texts)) {
-    await open(screen, mode);
+for (const mode of ["light", "dark", "watery"]) for (const [screen, list] of Object.entries(texts)) {
+    await open(screen, mode === "dark" ? "dark" : "light", "look=" + mode);
     const boxes = await page.evaluate(list => list.flatMap(sel => [...document.querySelectorAll(sel)].map(el => {
         const r = document.createRange(); r.selectNodeContents(el);
         const t = [...el.childNodes].find(n => n.nodeType === 3 && n.data.trim()); if (t) r.selectNode(t);
@@ -62,6 +62,12 @@ for (const [name, extra] of [["Discord, no theme", "theme=0"], ["glass full", ""
     t.sort((a, b) => a - b);
     const style = await page.evaluate(() => { let n = 0; const t0 = performance.now(); for (let i = 0; i < 40; i++) { document.documentElement.classList.toggle("x-test"); document.body.style.setProperty("--x-test", i); getComputedStyle(document.querySelector(".messageContent_x")).color; } return (performance.now() - t0) / 40; });
     console.log(` ${name.padEnd(18)} idle paints in 3 s: ${idle.filter(e => e.name === "Paint").length}, frames drawn: ${idle.filter(e => e.name === "DrawFrame").length} | scroll frame median ${t[t.length >> 1].toFixed(1)} ms, worst 5% ${t[Math.floor(t.length * .95)].toFixed(1)} ms | full style pass ${style.toFixed(2)} ms`);
+}
+console.log("\nSETTINGS WINDOW: average frame while scrolling");
+for (const [name, extra] of [["no theme", "theme=0"], ["light", "look=light"], ["dark", "look=dark"], ["watery", "look=watery"]]) {
+    await open("window", name === "dark" ? "dark" : "light", extra);
+    const t = await page.evaluate(() => new Promise(done => { const s = document.querySelector(".scroll_x"), t = []; let i = 0, p = performance.now(); (function f(n) { t.push(n - p); p = n; s.scrollTop += 25; ++i < 80 ? requestAnimationFrame(f) : done(t.slice(5)); })(p); }));
+    console.log(` ${name}: ${(t.reduce((a, b) => a + b) / t.length).toFixed(1)} ms`);
 }
 console.log("\nQUALITY SWITCH: what the side panels use");
 for (const [name, extra] of [["focused", ""], ["unfocused (gaming)", "focus=0"], ["set to off", css(":root{--aero-glass:off}")]]) {

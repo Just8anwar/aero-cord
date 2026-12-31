@@ -7,9 +7,8 @@ const here = fileURLToPath(new URL(".", import.meta.url)), out = here + "../docs
 mkdirSync(out, { recursive: true });
 const shots = [
     ["before", "chat", "dark", "theme=0"], ["before-day", "chat", "light", "theme=0"],
-    ...["chat", "friends", "popouts", "settings", "call"].flatMap(s => [[`${s}-day`, s, "light"], [`${s}-night`, s, "dark"]]),
-    ["glass-light", "chat", "light", "css=" + encodeURIComponent(":root{--aero-glass:light}")],
-    ["glass-off", "chat", "light", "css=" + encodeURIComponent(":root{--aero-glass:off}")],
+    ...["light", "dark", "watery"].flatMap(look => ["chat", "friends", "popouts", "window", "call"].map(s => [`${look}-${s === "window" ? "settings" : s}`, s, look === "dark" ? "dark" : "light", "look=" + look])),
+    ...["light", "off"].map(g => [`glass-${g}`, "chat", "light", `look=light&css=${encodeURIComponent(`:root{--aero-glass:${g}}`)}`]),
 ];
 const b = await chromium.launch({ executablePath: process.env.CHROME, args: ["--allow-file-access-from-files", "--ignore-gpu-blocklist"] });
 const page = await b.newPage({ viewport: { width: 1600, height: 900 } });
