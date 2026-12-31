@@ -180,3 +180,6 @@ svg{display:block;flex:none}
 .settings_x{width:1200px;height:100%;display:flex;background:var(--background-base-low);border-radius:12px;overflow:hidden}
 .sidebar_cR4ic2{width:280px;flex:none;padding:16px;overflow:hidden;border-right:1px solid var(--border-subtle)}
 .scroll_x{flex:1;overflow-y:scroll;padding:36px 40px;scrollbar-width:thin}
+/* Discord keeps room for the user panel inside the lists */
+.scroller_ysO7Gy,.scroller_Bce46W{margin-bottom:var(--custom-app-panels-height)}
+.container_H5ozaj{padding-bottom:8px}

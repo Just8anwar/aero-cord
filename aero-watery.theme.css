@@ -2,7 +2,7 @@
  * @name Aero Watery
  * @description Mountain lake and turquoise glass. Frutiger Aero with real bending glass.
  * @author Just8anwar
- * @version 1.1.0
+ * @version 1.1.1
  * @source https://github.com/Just8anwar/aero-cord
  */
 
@@ -408,6 +408,9 @@ body, .app_QbT-Jy, .app_YRXZu0, .layers_YRXZu0, .layer_C_WHpX, .appAsidePanelWra
 .sidebar_pog62O { margin: 0 var(--_gap) var(--_gap); }
 :is(.guilds_pog62O, nav[class*="guilds_"]) { margin: 0 var(--_gap) calc(var(--custom-app-panels-height, 0px) + var(--_gap)) 0; }
 [class*="sidebarList_"] { margin-bottom: calc(var(--custom-app-panels-height, 0px) + var(--_gap)); overflow: hidden; }
+/* Discord also reserves the user panel's height inside the lists; the panel above already did, so drop it */
+.scroller_ysO7Gy, .scroller_Bce46W { margin-bottom: 0 !important; }
+.container_H5ozaj { padding-bottom: 0 !important; }
 :is(.panels_pog62O, section[class*="panels_"]) { inset-inline: 0; bottom: 0; width: 100%; }
 .page_pog62O { border: 0 !important; padding: 0 var(--_gap) var(--_gap) 0; box-sizing: border-box; }
 .chat_z_gUBg, .container_zrUwGA { background: transparent !important; border: 0 !important; }
