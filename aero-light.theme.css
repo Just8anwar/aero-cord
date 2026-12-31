@@ -2,7 +2,7 @@
  * @name Aero Light
  * @description Blue sky, green grass and clear glass. Frutiger Aero with real bending glass.
  * @author Just8anwar
- * @version 1.0.0
+ * @version 1.1.0
  * @source https://github.com/Just8anwar/aero-cord
  */
 
@@ -78,6 +78,10 @@ body { --_pane-fx: none; --_float-fx: none; --_pane-tint: 100%; --_float-tint: 1
         --_core-soft: 9px;
     }
 }
+
+/* Settings opens on top of every glass panel. Switch their glass off meanwhile, or it is all redrawn
+   behind the window on each frame of the opening animation, each scroll step and each hover. */
+body:has(.modal__F9ieB, .standardSidebarView_jnk11m) { --_pane-fx: none; --_bar-fx: none; --_rim-tint: 45%; }
 
 /* ====================================================================
    2. Palette

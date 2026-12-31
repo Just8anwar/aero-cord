@@ -8,11 +8,11 @@ Three Vencord themes with the glossy look of 2006 to 2010: sky, water, grass and
 | --- | --- | --- |
 | ![Aero Light](docs/light-chat.jpg) | ![Aero Dark](docs/dark-chat.jpg) | ![Aero Watery](docs/watery-chat.jpg) |
 | Blue sky and green grass | Starry night | Mountain lake, turquoise glass |
-| **[Download Light](https://github.com/Just8anwar/aero-cord/releases/latest/download/aero-light.theme.css)** | **[Download Dark](https://github.com/Just8anwar/aero-cord/releases/latest/download/aero-dark.theme.css)** | **[Download Watery](https://github.com/Just8anwar/aero-cord/releases/latest/download/aero-watery.theme.css)** |
+| **[Download Light](https://github.com/Just8anwar/aero-cord/blob/main/aero-light.theme.css)** | **[Download Dark](https://github.com/Just8anwar/aero-cord/blob/main/aero-dark.theme.css)** | **[Download Watery](https://github.com/Just8anwar/aero-cord/blob/main/aero-watery.theme.css)** |
 
 ## Install
 
-1. Download one of the three files above.
+1. Click one of the downloads above, then the **Download raw file** button (arrow pointing down) at the top right of the file.
 2. In Discord, open User Settings, then Themes in the Vencord section, and click **Open Themes Folder**.
 3. Put the file in that folder, go back to Discord and switch the theme on.
 
@@ -85,7 +85,7 @@ The "off" mode has no filter at all. The highlight that follows the rim when you
 
 - Nothing in the theme animates by itself. On the mock page, an idle window drew 0 frames in 3 seconds.
 - Chat has no glass filter behind it. In Full, scrolling still redraws the panels next to it.
-- The settings window is solid on purpose, so it scrolls smoothly.
+- The settings window is solid, and the glass behind it switches off while it is open, so it opens and scrolls smoothly.
 - When a game has focus, the theme drops to `light`. Set `--aero-glass-unfocused: off` to save more.
 
 This was measured on a machine without a graphics card, so there is no FPS number from a real game yet.
